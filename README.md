@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Batin</h1>
-<h3 align="center">15 Years Old Polyglot Programmer From Turkiye</h3>
+<h3 align="center">Polyglot Programmer From Turkiye</h3>
 
 - 🔭 I’m currently working on [bsplus](https://github.com/batinodev/bsplus)
 
